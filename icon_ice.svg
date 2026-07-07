@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#08233a" flood-opacity="0.28"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#03131e" flood-opacity="0.22"/>
+  </filter>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8feff"/><stop offset="0.55" stop-color="#8ee8ff"/><stop offset="1" stop-color="#4d9fd9"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#e9f0f7"/><stop offset="1" stop-color="#748391"/>
+  </linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#c98c50"/><stop offset="1" stop-color="#6e3e21"/>
+  </linearGradient>
+  <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff6a3"/><stop offset="0.45" stop-color="#ff9b22"/><stop offset="1" stop-color="#df3145"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="38%" r="62%">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/><stop offset="0.62" stop-color="#8ff6ff" stop-opacity="0.78"/><stop offset="1" stop-color="#337ec5" stop-opacity="0.15"/>
+  </radialGradient>
+</defs>
+<path d="M37 24l53 10 14 58-47 22-38-36z" fill="url(#ice)" stroke="#286f9b" stroke-width="7" filter="url(#shadow)"/><path d="M43 33l14 74M88 39L25 79M99 91L39 29" stroke="#faffff" stroke-width="4" opacity=".65"/></svg>
